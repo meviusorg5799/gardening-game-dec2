@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunpatch Hollow — a cozy season of gardening</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand">
+      <span id="brand-mark" aria-hidden="true"></span>
+      <div>
+        <h1>Sunpatch Hollow</h1>
+        <p id="tagline">One small garden, one short season, one market basket to fill.</p>
+      </div>
+    </div>
+    <div id="season-box" aria-label="Season calendar">
+      <div id="season-title">Spring Season</div>
+      <div id="calendar"></div>
+      <div id="day-line"><span id="day-label">Day 1 of 28</span><span id="weather-label">Sunny</span></div>
+      <div id="day-progress"><div id="day-progress-fill"></div></div>
+    </div>
+    <div id="purse-box">
+      <div id="coin-line"><span class="coin-dot"></span><span id="coins">40</span> coins</div>
+      <div id="goal-line">Goal: earn <b>300</b> coins before winter</div>
+      <div id="earned-line">Earned so far: <span id="earned">0</span></div>
+    </div>
+  </header>
+
+  <main id="stage">
+    <section id="garden-wrap">
+      <canvas id="garden" width="860" height="560"></canvas>
+      <div id="toast" role="status"></div>
+      <div id="overlay">
+        <div id="overlay-card">
+          <h2 id="overlay-title">Sunpatch Hollow</h2>
+          <p id="overlay-text"></p>
+          <div id="overlay-stats"></div>
+          <button id="overlay-button" type="button">Start the season</button>
+          <p id="overlay-help">Mouse: click a bed to use the held tool. Keys: 1–4 tools, Q/E choose seed, WASD/arrows move, Space use tool, N end day, P pause, M mute.</p>
+        </div>
+      </div>
+    </section>
+
+    <aside id="sidebar">
+      <section class="panel" id="tools-panel">
+        <h2>In hand</h2>
+        <div id="tool-row"></div>
+        <p id="tool-hint">Pick a tool, then click a bed.</p>
+      </section>
+
+      <section class="panel" id="seeds-panel">
+        <h2>Seed pouch</h2>
+        <div id="seed-list"></div>
+        <p class="panel-note">Click a seed to hold it. Buy more with coins.</p>
+      </section>
+
+      <section class="panel" id="basket-panel">
+        <h2>Harvest basket</h2>
+        <div id="basket-list"></div>
+        <button id="sell-button" type="button">Sell basket at market</button>
+        <p class="panel-note" id="basket-note">Harvest ripe crops, then sell them here.</p>
+      </section>
+
+      <section class="panel" id="day-panel">
+        <h2>The day</h2>
+        <p id="day-summary">Morning. The soil is fresh and ready.</p>
+        <div id="day-buttons">
+          <button id="end-day-button" type="button">End day (N)</button>
+          <button id="pause-button" type="button">Pause (P)</button>
+          <button id="mute-button" type="button">Sound: on (M)</button>
+        </div>
+      </section>
+    </aside>
+  </main>
+
+  <footer id="helpbar">
+    <span><b>1</b> Plant</span><span><b>2</b> Water</span><span><b>3</b> Harvest</span><span><b>4</b> Clear</span>
+    <span><b>Q/E</b> seed</span><span><b>WASD</b> walk</span><span><b>Space</b> use tool</span><span><b>N</b> end day</span>
+    <span class="help-right">Rain waters every bed for free. Dry soil stalls growth — keep beds damp.</span>
+  </footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
